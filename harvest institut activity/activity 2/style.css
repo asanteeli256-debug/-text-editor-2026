@@ -1,0 +1,17 @@
+body{
+    text-align: center;
+    margin-top: 50px;
+}
+
+input{
+    padding: 10px;
+}
+
+button{
+    padding: 10px;
+    cursor: pointer;
+}
+
+li{
+    margin: 10px;
+}
